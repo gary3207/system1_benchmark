@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "network_enabled": false,
+  "dataset": {
+    "target_cases": 4500,
+    "text_share": 0.8,
+    "ranking_group_size": 5
+  },
+  "reference": {
+    "primary_model": "gpt-6.1-sol",
+    "secondary_model": "gpt-6-astra",
+    "reasoning_effort": "high"
+  },
+  "evaluation": {
+    "openai": {"model": "gpt-6-luna"},
+    "jev": {"model": "jev-1.14.0"}
+  },
+  "execution": {
+    "timeout_seconds": 90,
+    "concurrency": 1,
+    "max_attempts": 1
+  },
+  "policy": {
+    "predicate_threshold": 0.5,
+    "score_tolerance": 1e-9
+  }
+}

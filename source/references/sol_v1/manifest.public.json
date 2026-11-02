@@ -1,0 +1,18 @@
+{
+  "version": "sol-v1",
+  "dataset": "source/datasets/v1/cases.jsonl",
+  "dataset_fingerprint": "5feadc072861f8eb6cd5f83184eee180c7243b443b9e05a29031ab81d8574c6f",
+  "results_file": "results.jsonl",
+  "results_sha256": "92659839541ac1143e2f857b790b36746afac268618370f0280c205c16d19105",
+  "reference_units": 3300,
+  "candidate_judgments": 4500,
+  "reference_by_task": {"choice": 1500, "predicate": 1500, "score": 300},
+  "reference_statuses": {"ok": 3300},
+  "transport": "codex-cli-chatgpt-oauth",
+  "configured_model": "gpt-6.1-sol",
+  "provider_model_snapshot": "unknown",
+  "human_semantic_validation": false,
+  "synthetic_dataset": true,
+  "complete_model_comparison_available": false,
+  "scope": "Fixed normalized references only. Raw responses, private run metadata, usage logs and credentials are not published."
+}

@@ -1,0 +1,4 @@
+# Preserve frozen input/reference bytes and their published SHA-256 values.
+source/datasets/v1/** -text
+source/references/sol_v1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.png -text
